@@ -16,13 +16,17 @@ description: Use whenever the user mentions "Adnane Work" / "adnane work", their
 
 ## How to open the files behind the links
 
-Most files are on `webforge-studio-laydouh.laydouh.chatgpt.site`. **That site needs the user's ChatGPT login**: without it you only get a "Sign in required" page. So:
+**All files that were on the WebForge site are in the private GitHub repository `fitbite2660/adnane-work`** (1378 unique files, copied on 2026-12-12). Look there first:
 
-- If a private GitHub repository with the user's files is attached to the session (for example one named `adnane-work`), look there first.
-- Otherwise ask the user to paste the file's text, or to upload the file. Name the exact file you need.
+- Claude Code: if the repo is not attached, add it (`add_repo` owner `fitbite2660`, repo `adnane-work`) and clone it. In claude.ai: the GitHub connector, repository `adnane-work`.
+- Find a file by title in `catalogus-adnane-work.json` (one JSON record per line: `p` path, `t` titles as on the site, `z` zip group, `c` category). Many files have hash names, so always search the catalogue, for example `grep -i "vanta_master" catalogus-adnane-work.json`. `README.md` lists the key files.
+- Videos there are 480x270 previews and most images are 800 px wide, as delivered. Originals are not in the repo.
+
+Not in that repo:
 - Figma links: Figma blocks automated visitors. Use a connected Figma connector if there is one; otherwise ask for exported PNG frames.
 - Notion and Google Sheets links: use a connected connector if there is one; otherwise ask the user to paste the content.
-- In a cloud session with a network allowlist, a host may also be blocked: ask for access to that exact host before you say a file cannot be opened.
+- The user's own websites are Claude artifacts: open them with `read_artifact`.
+- The original site `webforge-studio-laydouh.laydouh.chatgpt.site` needs the user's ChatGPT login; you only get "Sign in required".
 - Never invent what a file contains. When you choose items by title only, say so.
 
 ## Categories (id: contents, about how many items)
